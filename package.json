@@ -51,7 +51,7 @@
     "mdast-util-to-markdown": "^2.1.2",
     "mediabunny": "^1.61.4",
     "next": "16.4.1",
-    "parse5": "^8.0.0",
+    "parse5": "^8.1.1",
     "pdfjs-dist": "^6.3.289",
     "pg": "^8.20.0",
     "pinyin-pro": "^3.28.1",
@@ -92,5 +92,11 @@
     "tsx": "^4.23.1",
     "typescript": "^5",
     "vitest": "^4.1.10"
+  },
+  "overrides": {
+    "vite": "8.1.7",
+    "@openclaw/ai": {
+      "ws": "8.23.0"
+    }
   }
 }
